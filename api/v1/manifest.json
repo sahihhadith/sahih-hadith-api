@@ -1,1 +1,25 @@
-{"api_version":"1","dataset_version":3,"dataset_id":"sahih-hadith","generated_at":"2026-12-27T16:17:50+02:00","site_generation":191,"entries":8377,"items_total":8628,"hidden_items":174,"page_size":100,"page_count":84,"checksum":{"algorithm":"sha256","scope":"entries (all hadith objects, id order, compact JSON)","value":"36e283c8e737b259036944e5b2d156011583ecef686af34ba5028114db469d8c"},"endpoints":{"manifest":"manifest.json","catalog":"catalog.json","index":"index.json","pages":"pages/{page}.json","hadith":"hadith/{id}.json"},"notes":"ids are the site/app card numbers (1..8377). Text is the matn with its chain in \"isnad\". The checksum covers every hadith object, so a client can verify a downloaded copy."}
+{
+ "api_version": "1",
+ "dataset_version": 5,
+ "dataset_id": "sahih-hadith",
+ "generated_at": "2026-12-30T11:45:00+02:00",
+ "site_generation": 200,
+ "entries": 8426,
+ "items_total": 8426,
+ "hidden_items": 0,
+ "page_size": 8426,
+ "page_count": 1,
+ "checksum": {
+  "algorithm": "sha256",
+  "scope": "entries (all hadith objects, id order, compact JSON)",
+  "value": "0df9f1560e36623bee124246f7386942235d26cec5fae9ef5a297d4f62d3eebc"
+ },
+ "endpoints": {
+  "manifest": "manifest.json",
+  "catalog": "catalog.json",
+  "index": "index.json",
+  "pages": "pages/{page}.json",
+  "hadith": "hadith/{id}.json"
+ },
+ "notes": "ids are the site/app card numbers. matn is the text without the chain; the chain is in isnad. Single page (page_count=1) carrying every entry."
+}
